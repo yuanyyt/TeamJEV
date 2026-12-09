@@ -16,7 +16,15 @@ AGENTS.md
 draft.md
 
 # Data files
-data/
+reference/
+results/**/*.jsonl
+results/**/*.npz
 
 # test
 test/
+
+# setting
+.env
+
+# third party repos
+third_party/

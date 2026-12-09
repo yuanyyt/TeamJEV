@@ -4,4 +4,28 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = ["gdown>=5.2", "numpy>=2.2", "pytrio==0.2.9", "pyyaml>=6.0", "swanlab>=0.10.4", "transformers>=5.0"]
+dependencies = [
+    "anyjev>=0.3.0",
+    "gdown>=5.2",
+    "numpy>=2.2",
+    "openai>=3.63.0",
+    "python-dotenv>=1.2.4",
+    "pytrio==0.2.9",
+    "pyyaml>=6.0",
+    "rank-bm25>=0.2.2",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "swanlab>=0.10.4",
+    "tinker>=0.42.0",
+    "tinker-cookbook>=0.5.3",
+    "torch==2.6.0",
+    "transformers>=5.0",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu118" }
+
+[[tool.uv.index]]
+name = "pytorch-cu118"
+url = "https://download.pytorch.org/whl/cu118"
+explicit = true
